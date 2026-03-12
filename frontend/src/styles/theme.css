@@ -1,0 +1,187 @@
+/**
+ * Theme CSS Variables
+ * 
+ * Defines CSS custom properties for theming the application.
+ * Supports light and dark modes with smooth transitions.
+ * 
+ * Variables are organized into:
+ * - Colors (background, foreground, primary, secondary, etc.)
+ * - Spacing and sizing
+ * - Border radius
+ * - Typography
+ * - Shadows
+ */
+
+/* ===================================================================
+   ROOT VARIABLES (Light Theme - Default)
+   =================================================================== */
+
+:root {
+  /* Background Colors - Improved contrast */
+  --background: 0 0% 100%;           /* Pure white background */
+  --foreground: 222.2 84% 4.9%;      /* Almost black text */
+  
+  /* Card Colors */
+  --card: 0 0% 100%;                 /* White card background */
+  --card-foreground: 222.2 84% 4.9%; /* Dark card text */
+  
+  /* Popover Colors */
+  --popover: 0 0% 100%;              /* White popover background */
+  --popover-foreground: 222.2 84% 4.9%; /* Dark popover text */
+  
+  /* Primary Colors - More vibrant */
+  --primary: 217 91% 60%;            /* Vibrant blue */
+  --primary-foreground: 0 0% 100%;   /* White on primary */
+  
+  /* Secondary Colors */
+  --secondary: 210 40% 96.1%;        /* Light gray-blue */
+  --secondary-foreground: 222.2 47.4% 11.2%; /* Dark text on secondary */
+  
+  /* Muted Colors */
+  --muted: 210 40% 96.1%;            /* Light muted background */
+  --muted-foreground: 215.4 16.3% 44%; /* Better contrast gray text */
+  
+  /* Accent Colors */
+  --accent: 217 91% 95%;             /* Light blue accent */
+  --accent-foreground: 222.2 47.4% 11.2%; /* Dark accent text */
+  
+  /* Destructive Colors (Errors) */
+  --destructive: 0 84.2% 60.2%;      /* Red for errors */
+  --destructive-foreground: 0 0% 100%; /* White text on errors */
+  
+  /* Border Colors */
+  --border: 214.3 31.8% 88%;         /* Slightly darker border for better visibility */
+  --input: 214.3 31.8% 88%;          /* Input border */
+  --ring: 217 91% 60%;               /* Focus ring (primary) */
+  
+  /* Chart Colors */
+  --chart-1: 12 76% 61%;             /* Chart color 1 (orange) */
+  --chart-2: 173 58% 39%;            /* Chart color 2 (teal) */
+  --chart-3: 197 37% 24%;            /* Chart color 3 (dark blue) */
+  --chart-4: 43 74% 66%;             /* Chart color 4 (yellow) */
+  --chart-5: 27 87% 67%;             /* Chart color 5 (coral) */
+  
+  /* Spacing */
+  --radius: 0.5rem;                  /* Border radius */
+  
+  /* Shadows */
+  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+  --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+  --shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+}
+
+/* ===================================================================
+   DARK THEME - Improved visibility
+   =================================================================== */
+
+.dark {
+  /* Background Colors - Better contrast */
+  --background: 224 71% 4%;          /* Rich dark blue-black */
+  --foreground: 213 31% 95%;         /* Bright almost white text */
+  
+  /* Card Colors */
+  --card: 224 71% 8%;                /* Slightly lighter card background */
+  --card-foreground: 213 31% 95%;    /* Bright card text */
+  
+  /* Popover Colors */
+  --popover: 224 71% 8%;             /* Dark popover background */
+  --popover-foreground: 213 31% 95%; /* Bright popover text */
+  
+  /* Primary Colors */
+  --primary: 217 91% 60%;            /* Vibrant blue for dark mode */
+  --primary-foreground: 0 0% 100%;   /* White text on primary */
+  
+  /* Secondary Colors */
+  --secondary: 215 25% 15%;          /* Dark gray-blue */
+  --secondary-foreground: 213 31% 95%; /* Bright text on secondary */
+  
+  /* Muted Colors */
+  --muted: 215 25% 15%;              /* Dark muted background */
+  --muted-foreground: 217 10% 70%;   /* Light gray text with better contrast */
+  
+  /* Accent Colors */
+  --accent: 215 25% 18%;             /* Dark accent background */
+  --accent-foreground: 213 31% 95%;  /* Bright accent text */
+  
+  /* Destructive Colors (Errors) */
+  --destructive: 0 72% 55%;          /* Brighter red for dark mode */
+  --destructive-foreground: 0 0% 100%; /* White text on errors */
+  
+  /* Border Colors */
+  --border: 215 25% 22%;             /* Visible dark border */
+  --input: 215 25% 22%;              /* Input border */
+  --ring: 217 91% 60%;               /* Focus ring (blue) */
+  
+  /* Chart Colors */
+  --chart-1: 220 70% 50%;            /* Chart color 1 (blue) */
+  --chart-2: 160 60% 45%;            /* Chart color 2 (teal) */
+  --chart-3: 30 80% 55%;             /* Chart color 3 (orange) */
+  --chart-4: 280 65% 60%;            /* Chart color 4 (purple) */
+  --chart-5: 340 75% 55%;            /* Chart color 5 (pink) */
+}
+
+/* ===================================================================
+   BASE STYLES
+   =================================================================== */
+
+* {
+  border-color: hsl(var(--border));
+}
+
+body {
+  background-color: hsl(var(--background));
+  color: hsl(var(--foreground));
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* ===================================================================
+   UTILITY CLASSES
+   =================================================================== */
+
+/* Background utilities */
+.bg-background { background-color: hsl(var(--background)); }
+.bg-foreground { background-color: hsl(var(--foreground)); }
+.bg-card { background-color: hsl(var(--card)); }
+.bg-primary { background-color: hsl(var(--primary)); }
+.bg-secondary { background-color: hsl(var(--secondary)); }
+.bg-muted { background-color: hsl(var(--muted)); }
+.bg-accent { background-color: hsl(var(--accent)); }
+.bg-destructive { background-color: hsl(var(--destructive)); }
+
+/* Text color utilities */
+.text-foreground { color: hsl(var(--foreground)); }
+.text-background { color: hsl(var(--background)); }
+.text-primary { color: hsl(var(--primary)); }
+.text-secondary { color: hsl(var(--secondary-foreground)); }
+.text-muted { color: hsl(var(--muted-foreground)); }
+.text-destructive { color: hsl(var(--destructive)); }
+
+/* Border utilities */
+.border { border-color: hsl(var(--border)); }
+.border-primary { border-color: hsl(var(--primary)); }
+.border-destructive { border-color: hsl(var(--destructive)); }
+
+/* Shadow utilities */
+.shadow-sm { box-shadow: var(--shadow-sm); }
+.shadow-md { box-shadow: var(--shadow-md); }
+.shadow-lg { box-shadow: var(--shadow-lg); }
+.shadow-xl { box-shadow: var(--shadow-xl); }
+
+/* Focus ring */
+.focus-ring:focus-visible {
+  outline: 2px solid hsl(var(--ring));
+  outline-offset: 2px;
+}
+
+/* Smooth transitions for theme changes */
+* {
+  transition-property: background-color, border-color, color, fill, stroke;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms;
+}
+
+/* Disable transitions on theme change to prevent flash */
+.theme-transition * {
+  transition: none !important;
+}

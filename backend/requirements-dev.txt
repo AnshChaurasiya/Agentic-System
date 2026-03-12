@@ -1,0 +1,17 @@
+# Development Dependencies
+pytest==8.0.0
+pytest-asyncio==0.23.4
+pytest-cov==4.1.0
+httpx==0.26.0  # For testing async endpoints
+faker==22.6.0  # For generating test data
+
+# Code Quality
+black==24.1.1
+flake8==7.0.0
+mypy==1.8.0
+isort==5.13.2
+
+# Development Tools
+ipython==8.21.0
+ipdb==0.13.13
+watchdog==4.0.0  # File watching for auto-reload

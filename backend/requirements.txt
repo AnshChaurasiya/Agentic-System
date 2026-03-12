@@ -1,0 +1,46 @@
+# Core FastAPI & Server
+fastapi==0.110.0
+uvicorn[standard]==0.27.0
+gunicorn==21.2.0
+python-multipart==0.0.9
+
+# Database
+sqlalchemy[asyncio]==2.0.25
+asyncpg==0.29.0
+alembic==1.13.1
+psycopg2-binary==2.9.9
+
+# Data Validation
+pydantic[email]==2.6.0
+pydantic-settings==2.1.0
+
+# Security & Authentication
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+cryptography==42.0.2
+
+# Background Tasks & Queue
+celery[redis]==5.3.4
+redis>=4.5.2,<5.0.0
+
+# Supabase (Cloud Sync - Optional)
+supabase==2.3.0
+
+# AI/ML - Optimized for low-end systems
+# Using smaller, more efficient libraries
+llama-cpp-python==0.2.55  # For local model inference
+openai==1.12.0  # For cloud providers
+anthropic==0.18.0  # For Claude
+
+# HTTP Client
+httpx>=0.24.0,<0.25.0
+
+
+# Utilities
+python-dotenv==1.0.1
+tenacity==8.2.3  # Retry logic
+structlog==24.1.0  # Structured logging
+python-dateutil==2.8.2
+
+# Performance & Monitoring
+psutil==5.9.8  # System resource monitoring

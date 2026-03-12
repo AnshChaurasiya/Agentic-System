@@ -1,0 +1,46 @@
+# Root .gitignore for Local AI Agent Platform
+
+# Frontend
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.env*.local
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+
+# Backend
+backend/__pycache__/
+backend/*.py[cod]
+backend/.env
+backend/.venv/
+backend/venv/
+backend/*.log
+backend/models/*
+!backend/models/.gitkeep
+backend/logs/*
+!backend/logs/.gitkeep
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Docker
+.docker/
+
+# Misc
+.env
+.env.local
+*.log
